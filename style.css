@@ -12,4 +12,4 @@ a { color: var(--ribbon); }
 nav { margin-top: 36px; padding-top: 18px; border-top: 1px dashed #c9bda8; font-size: 15px; color: var(--muted); }
 dt { font-weight: 600; margin-top: 14px; }
 dd { margin: 4px 0 0; }
-@media (max-width: 640px) { .sheet { margin: 0; border-radius: 0; padding: 32px 22px 40px; min-height: 100vh; } h1 { font-size: 26px; } }
+@media (max-width: 640px) { .sheet { margin: 0; border-radius: 0; padding: 32px 22px 40px; min-height: 100vh; } h1 { font-size: 28px; } }
